@@ -16,7 +16,7 @@ import {
  * The full list of what degrades and how is in docs/resilience.md.
  */
 
-const CHUNKS = '**/_next/static/chunks/**';
+const CHUNKS = /\/_next\/static\/chunks\/.*\.js/;
 
 /** Every app script requested from now on fails, as on a dropped connection. */
 async function breakDownloads(page: Page): Promise<void> {

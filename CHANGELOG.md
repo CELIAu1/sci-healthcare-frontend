@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- One search over everything (`src/components/CommandPalette.tsx`, `src/lib/global-search.ts`, `src/components/SearchButton.tsx`, #513): the Ctrl/Cmd+K palette now finds clinics, services, the connected wallet's vouchers and pages, grouped by kind, and has a button in the header. Lists come from the API and are matched in the browser, so nothing typed is sent or put in a URL.
+- Clear messages when something is missing (`docs/resilience.md`, `public/boot-check.js`, #511): with JavaScript off, when the app's scripts cannot start, when a page or widget does not finish downloading, and in browsers without Web Crypto. A failed scanner download no longer takes the clinic desk with it, and a failed wallet download can be retried.
+- Declining in the wallet says so instead of "[object Object]", a refused connection is explained, and a wallet that never answers no longer leaves the button on "Signing…" (`src/lib/wallet-errors.ts`, #510). Found by new end-to-end tests that drive the real wallet kit against a mock extension (`tests/e2e/wallet-flows.spec.ts`).
+- Pull requests show how the JavaScript bundle changed and which packages or files drove it (`scripts/bundle-report.mjs`, `.github/workflows/bundle-comment.yml`, #512).
 - Features lost when #411, #412 and #416 were merged are back: the presence code on funding and claiming (#285), clinic capacity and scheduled prices (#284, #282), the desk's daily summary and earnings totals, the local currency estimate (#132), receipt sharing (#122), expiry reminders (#194), the checkout's decoded transaction details (#334), and the calls behind splitting a dispute and moving a voucher (#289, #287), which threw because the contract bindings do not contain them (`src/lib/contracts/spec-coverage.test.ts` now checks this).
 - The decoded transaction details no longer show stand-in values for a real transaction (`src/lib/decode-transaction.ts`): an envelope without base64 padding was taken for the test mock.
 - The offline shell says it cannot reach the indexer instead of "No verified clinics yet", and loads on an iPhone after one visit (`public/sw.js`).

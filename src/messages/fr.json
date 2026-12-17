@@ -25,19 +25,38 @@
       "dismiss": "Fermer la notification"
     },
     "commandPalette": {
-      "title": "Aller à",
-      "search": "Rechercher des cliniques, des pages ou un numéro de bon",
-      "results": "Résultats de navigation",
-      "noResults": "Aucune destination correspondante",
+      "title": "Rechercher",
+      "search": "Rechercher des cliniques, des services et vos bons",
+      "results": "Résultats de la recherche",
+      "noResults": "Aucun résultat",
       "resultCount": {
         "one": "{count} résultat",
         "other": "{count} résultats"
       },
       "openVoucher": "Ouvrir le bon n° {id}",
-      "openVoucherDescription": "Aller au numéro de bon",
+      "openVoucherDescription": "Ouvrir n'importe quel bon par son numéro",
       "clinicCountry": "Clinique en {country}",
+      "groups": {
+        "vouchers": "Vos bons",
+        "clinics": "Cliniques",
+        "services": "Services",
+        "pages": "Pages"
+      },
+      "serviceSummary": {
+        "one": "À partir de {price} dans {count} clinique",
+        "other": "À partir de {price} dans {count} cliniques"
+      },
+      "more": {
+        "one": "{count} autre. Continuez à taper pour préciser.",
+        "other": "{count} autres. Continuez à taper pour préciser."
+      },
+      "loading": "Chargement…",
+      "sourceFailed": "Certains résultats n'ont pas pu être chargés : la liste est peut-être incomplète.",
+      "connectHint": "Connectez un portefeuille pour rechercher aussi dans vos bons.",
+      "partialVouchers": "Tous vos bons ne sont pas recherchés ici. Tapez un numéro complet pour en ouvrir un autre.",
       "pages": {
         "clinics": "Parcourir les cliniques vérifiées",
+        "services": "Comparer les soins par service",
         "howItWorks": "Découvrir les bons de soins",
         "myVouchers": "Voir les bons financés",
         "clinicDesk": "Gérer une clinique",

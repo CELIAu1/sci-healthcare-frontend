@@ -15,6 +15,7 @@ import { ConnectButton } from './ConnectButton';
 import { LowBandwidthToggle } from './LowBandwidthToggle';
 import { MockModeBadge } from './MockModeBadge';
 import { NetworkBadge } from './NetworkBadge';
+import { SearchButton } from './SearchButton';
 import { ThemeToggle } from './ThemeToggle';
 
 const LINKS = [
@@ -105,6 +106,7 @@ export function SiteHeader() {
           <NetworkBadge />
           <MockModeBadge />
           <ConnectButton />
+          <SearchButton />
           <KeyboardShortcuts />
           <button
             type="button"

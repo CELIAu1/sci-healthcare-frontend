@@ -25,19 +25,38 @@
       "dismiss": "Dismiss notification"
     },
     "commandPalette": {
-      "title": "Go to",
-      "search": "Search clinics, pages, or voucher number",
-      "results": "Navigation results",
-      "noResults": "No matching destinations",
+      "title": "Search",
+      "search": "Search clinics, services and your vouchers",
+      "results": "Search results",
+      "noResults": "Nothing matches",
       "resultCount": {
         "one": "{count} result",
         "other": "{count} results"
       },
       "openVoucher": "Open voucher #{id}",
-      "openVoucherDescription": "Go to voucher number",
+      "openVoucherDescription": "Open any voucher by its number",
       "clinicCountry": "{country} clinic",
+      "groups": {
+        "vouchers": "Your vouchers",
+        "clinics": "Clinics",
+        "services": "Services",
+        "pages": "Pages"
+      },
+      "serviceSummary": {
+        "one": "From {price} at {count} clinic",
+        "other": "From {price} at {count} clinics"
+      },
+      "more": {
+        "one": "{count} more. Keep typing to narrow it down.",
+        "other": "{count} more. Keep typing to narrow it down."
+      },
+      "loading": "Loading…",
+      "sourceFailed": "Some results could not be loaded, so this list may be incomplete.",
+      "connectHint": "Connect a wallet to search your vouchers too.",
+      "partialVouchers": "Not all of your vouchers are searched here. Type a full voucher number to open any other.",
       "pages": {
         "clinics": "Browse verified clinics",
+        "services": "Compare care by service",
         "howItWorks": "Learn about care vouchers",
         "myVouchers": "View funded vouchers",
         "clinicDesk": "Manage a clinic",

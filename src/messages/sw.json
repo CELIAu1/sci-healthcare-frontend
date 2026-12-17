@@ -25,19 +25,38 @@
       "dismiss": "Funga arifa"
     },
     "commandPalette": {
-      "title": "Nenda kwa",
-      "search": "Tafuta kliniki, kurasa au namba ya vocha",
-      "results": "Matokeo ya urambazaji",
-      "noResults": "Hakuna mahali panapolingana",
+      "title": "Tafuta",
+      "search": "Tafuta kliniki, huduma na vocha zako",
+      "results": "Matokeo ya utafutaji",
+      "noResults": "Hakuna kinacholingana",
       "resultCount": {
         "one": "{count} tokeo",
         "other": "{count} matokeo"
       },
       "openVoucher": "Fungua vocha #{id}",
-      "openVoucherDescription": "Nenda kwa namba ya vocha",
+      "openVoucherDescription": "Fungua vocha yoyote kwa namba yake",
       "clinicCountry": "Kliniki ya {country}",
+      "groups": {
+        "vouchers": "Vocha zako",
+        "clinics": "Kliniki",
+        "services": "Huduma",
+        "pages": "Kurasa"
+      },
+      "serviceSummary": {
+        "one": "Kuanzia {price} katika kliniki {count}",
+        "other": "Kuanzia {price} katika kliniki {count}"
+      },
+      "more": {
+        "one": "{count} zaidi. Endelea kuandika ili kupunguza.",
+        "other": "{count} zaidi. Endelea kuandika ili kupunguza."
+      },
+      "loading": "Inapakia…",
+      "sourceFailed": "Baadhi ya matokeo hayakuweza kupakiwa, kwa hiyo orodha hii inaweza kuwa haijakamilika.",
+      "connectHint": "Unganisha pochi ili kutafuta vocha zako pia.",
+      "partialVouchers": "Si vocha zako zote zinazotafutwa hapa. Andika namba kamili ya vocha ili kufungua nyingine.",
       "pages": {
         "clinics": "Vinjari kliniki zilizothibitishwa",
+        "services": "Linganisha huduma za afya",
         "howItWorks": "Jifunze kuhusu vocha za huduma",
         "myVouchers": "Tazama vocha zilizofadhiliwa",
         "clinicDesk": "Simamia kliniki",

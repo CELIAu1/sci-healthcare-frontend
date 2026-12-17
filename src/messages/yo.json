@@ -423,19 +423,38 @@
       "dismiss": "Tì ìfitónilétí"
     },
     "commandPalette": {
-      "title": "Lọ sí",
-      "search": "Wá àwọn kílíníkì, àwọn ojú-ìwé tàbí nọ́mbà vóṣà",
-      "results": "Àwọn àbájáde ìlọ́nà",
-      "noResults": "Kò sí ibi tó bá mu",
+      "title": "Wá",
+      "search": "Wá àwọn kílíníkì, iṣẹ́ àti vóṣà rẹ",
+      "results": "Àwọn àbájáde ìwákiri",
+      "noResults": "Kò sí ohun tó bá mu",
       "resultCount": {
         "one": "Àbájáde {count}",
         "other": "Àwọn àbájáde {count}"
       },
       "openVoucher": "Ṣí vóṣà #{id}",
-      "openVoucherDescription": "Lọ sí nọ́mbà vóṣà",
+      "openVoucherDescription": "Ṣí vóṣà èyíkéyìí pẹ̀lú nọ́mbà rẹ̀",
       "clinicCountry": "Kílíníkì ní {country}",
+      "groups": {
+        "vouchers": "Àwọn vóṣà rẹ",
+        "clinics": "Àwọn kílíníkì",
+        "services": "Àwọn iṣẹ́",
+        "pages": "Àwọn ojú-ìwé"
+      },
+      "serviceSummary": {
+        "one": "Láti {price} ní kílíníkì {count}",
+        "other": "Láti {price} ní kílíníkì {count}"
+      },
+      "more": {
+        "one": "{count} sí i. Máa tẹ̀ síwájú láti dín in kù.",
+        "other": "{count} sí i. Máa tẹ̀ síwájú láti dín in kù."
+      },
+      "loading": "Ń gbé wọlé…",
+      "sourceFailed": "Àwọn àbájáde kan kò lè wọlé, nítorí náà àkójọ yìí lè má pé.",
+      "connectHint": "So àpò pọ̀ láti wá àwọn vóṣà rẹ pẹ̀lú.",
+      "partialVouchers": "Kì í ṣe gbogbo vóṣà rẹ ni a ń wá níbí. Tẹ nọ́mbà vóṣà ní kíkún láti ṣí òmíràn.",
       "pages": {
         "clinics": "Wo àwọn kílíníkì tí a ti jẹ́rìí",
+        "services": "Ṣe àfiwé ìtọ́jú nípa iṣẹ́",
         "howItWorks": "Kọ́ nípa àwọn vóṣà ìtọ́jú",
         "myVouchers": "Wo àwọn vóṣà tí a dáwó lé",
         "clinicDesk": "Ṣàkóso kílíníkì",
