@@ -5,6 +5,7 @@ import {
   WalletTimeoutError,
   errorText,
 } from './wallet-errors';
+import { CryptoUnavailableError } from './web-crypto';
 
 /**
  * Contract error codes, mirrored from the Rust `#[contracterror]` enums.
@@ -333,6 +334,15 @@ export function humaniseError(
     if (locale === 'yo')
       return 'Apá kan nínú ètò yìí kò lè wọlé. Ṣàyẹ̀wò ìsopọ̀ rẹ, kí o sì tún ojú-ìwé gbé.';
     return 'Part of the app could not be downloaded. Check your connection, then reload the page.';
+  }
+  if (err instanceof CryptoUnavailableError) {
+    if (locale === 'fr')
+      return "Ce navigateur ne peut pas protéger les données du patient sur cette page : rien n'a été envoyé. Ouvrez l'application en https dans un navigateur à jour.";
+    if (locale === 'sw')
+      return 'Kivinjari hiki hakiwezi kulinda taarifa za mgonjwa kwenye ukurasa huu, kwa hiyo hakuna kilichotumwa. Fungua programu kwa https kwenye kivinjari kilichosasishwa.';
+    if (locale === 'yo')
+      return 'Aṣàwákiri yìí kò lè dáàbò bo ìsọfúnni aláìsàn lójú-ìwé yìí, nítorí náà a kò fi nǹkan kan ránṣẹ́. Ṣí ètò náà pẹ̀lú https nínú aṣàwákiri tuntun.';
+    return err.message;
   }
   const message = errorText(err);
   // Token failures surface through our contracts with the token's own error

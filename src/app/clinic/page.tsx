@@ -10,6 +10,7 @@ import { ClinicChecklist } from '@/components/ClinicChecklist';
 import { OfflineClaimQueue } from '@/components/OfflineClaimQueue';
 import { RecentVouchers } from '@/components/RecentVouchers';
 import { Sep24Cashout } from '@/components/Sep24Cashout';
+import { WidgetBoundary } from '@/components/WidgetBoundary';
 import {
   ClinicCapacitySection,
   ClinicDailySummarySection,
@@ -97,18 +98,20 @@ export default function ClinicDeskPage() {
       </div>
 
       {d.scannerOpen && (
-        <QrScannerModal
-          open={d.scannerOpen}
-          onClose={() => d.setScannerOpen(false)}
-          onScan={(voucherId, presenceSecret) => {
-            d.setScannerOpen(false);
-            // The code stays in memory; it is never put in a URL or stored.
-            if (presenceSecret) {
-              saveScannedPresenceCode(voucherId, presenceSecret);
-            }
-            d.router.push(`/vouchers/${voucherId}`);
-          }}
-        />
+        <WidgetBoundary label="The scanner">
+          <QrScannerModal
+            open={d.scannerOpen}
+            onClose={() => d.setScannerOpen(false)}
+            onScan={(voucherId, presenceSecret) => {
+              d.setScannerOpen(false);
+              // The code stays in memory; it is never put in a URL or stored.
+              if (presenceSecret) {
+                saveScannedPresenceCode(voucherId, presenceSecret);
+              }
+              d.router.push(`/vouchers/${voucherId}`);
+            }}
+          />
+        </WidgetBoundary>
       )}
 
       {d.standing !== null && (d.standing === 'Unregistered' || d.provider !== null) && (

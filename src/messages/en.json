@@ -252,6 +252,13 @@
     "escrowSolvencyMismatch": "The contract's books do not match its balance: {escrow} is recorded as open escrow but the contract holds {balance}. Do not rely on the indexed totals until this is understood.",
     "escrowIndexerMismatch": "The chain and the indexer disagree about open escrow: the contract says {chain}, the indexer says {indexed}."
   },
+  "resilience": {
+    "noScript": "JavaScript is turned off, so clinics, vouchers and wallets cannot load. You can still read How it works, the FAQ and Privacy. Turn JavaScript on to do the rest.",
+    "bootFailed": "The app did not start, so buttons on this page will not work. Check your connection or update your browser.",
+    "reload": "Reload the page",
+    "chunkTitle": "This page did not finish downloading",
+    "chunkBody": "The connection dropped, or the app was updated while it was open. Reload the page to continue."
+  },
   "wallet": {
     "connectDeclined": "Your wallet declined the connection, so nothing was shared. Press Connect wallet to try again.",
     "restoreFootprintConfirm": "Some archived contract data must be restored before this transaction can run. You will be asked to sign two transactions: restore the data (estimated network fee: {restoreFee} XLM), then complete your transaction (estimated network fee: {transactionFee} XLM). Estimated total network fees: {totalFee} XLM. Continue?",

@@ -252,6 +252,13 @@
     "escrowSolvencyMismatch": "Hesabu za mkataba haziendani na salio lake: {escrow} imeandikwa kama dhamana iliyo wazi lakini mkataba unashikilia {balance}. Usitegemee jumla za kiashiria hadi hili lielewike.",
     "escrowIndexerMismatch": "Mnyororo na kiashiria havikubaliani kuhusu dhamana iliyo wazi: mkataba unasema {chain}, kiashiria kinasema {indexed}."
   },
+  "resilience": {
+    "noScript": "JavaScript imezimwa, kwa hiyo kliniki, vocha na pochi haziwezi kupakiwa. Bado unaweza kusoma Jinsi inavyofanya kazi, Maswali na Faragha. Washa JavaScript ili kutumia mengine.",
+    "bootFailed": "Programu haikuanza, kwa hiyo vitufe kwenye ukurasa huu havitafanya kazi. Angalia muunganisho wako au usasishe kivinjari chako.",
+    "reload": "Pakia ukurasa upya",
+    "chunkTitle": "Ukurasa huu haukumaliza kupakuliwa",
+    "chunkBody": "Muunganisho ulikatika, au programu ilisasishwa ikiwa wazi. Pakia ukurasa upya ili kuendelea."
+  },
   "wallet": {
     "connectDeclined": "Pochi yako imekataa muunganisho, kwa hiyo hakuna kilichoshirikiwa. Bonyeza Unganisha pochi ili ujaribu tena.",
     "connect": "Unganisha pochi",

@@ -252,6 +252,13 @@
     "escrowSolvencyMismatch": "La comptabilité du contrat ne correspond pas à son solde : {escrow} est enregistré comme séquestre ouvert alors que le contrat détient {balance}. Ne vous fiez pas aux totaux indexés tant que ce point n'est pas compris.",
     "escrowIndexerMismatch": "La chaîne et l'indexeur ne sont pas d'accord sur le séquestre ouvert : le contrat indique {chain}, l'indexeur indique {indexed}."
   },
+  "resilience": {
+    "noScript": "JavaScript est désactivé : les cliniques, les bons et les portefeuilles ne peuvent pas se charger. Vous pouvez toujours lire Comment ça marche, la FAQ et la page Confidentialité. Activez JavaScript pour le reste.",
+    "bootFailed": "L'application n'a pas démarré : les boutons de cette page ne fonctionneront pas. Vérifiez votre connexion ou mettez à jour votre navigateur.",
+    "reload": "Recharger la page",
+    "chunkTitle": "Cette page n'a pas fini de se télécharger",
+    "chunkBody": "La connexion a été coupée, ou l'application a été mise à jour pendant qu'elle était ouverte. Rechargez la page pour continuer."
+  },
   "wallet": {
     "connectDeclined": "Votre portefeuille a refusé la connexion : rien n'a été partagé. Appuyez sur Connecter le portefeuille pour réessayer.",
     "connect": "Connecter un portefeuille",
