@@ -26,6 +26,8 @@
     "test:e2e": "playwright test tests/e2e",
     "bundle:budget": "node scripts/bundle-budget.mjs",
     "bundle:budget:update": "node scripts/bundle-budget.mjs --update",
+    "bundle:analyze": "ANALYZE=json next build --webpack",
+    "bundle:report": "node scripts/bundle-report.mjs",
     "test:unit:coverage": "vitest run --coverage",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
