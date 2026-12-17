@@ -96,10 +96,13 @@ const FLOWS: Flow[] = [
     prepare: async (page) => {
       await page.goto('/my');
       await connectExtension(page);
-      await page.getByRole('button', { name: 'Dispute' }).click();
-      await page
-        .getByLabel('What went wrong?')
-        .selectOption({ label: 'A different service was provided' });
+      // The page is still growing as balances load, so a tap can miss.
+      const reason = page.getByLabel('What went wrong?');
+      await expect(async () => {
+        await page.getByRole('button', { name: 'Dispute' }).click();
+        await expect(reason).toBeVisible({ timeout: 1_000 });
+      }).toPass();
+      await reason.selectOption({ label: 'A different service was provided' });
     },
     submit: (page) =>
       page
