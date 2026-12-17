@@ -38,6 +38,7 @@
     "mockModeBanner": "Ipo ìdàgbàsókè àwòkọ́ṣe ti ń ṣiṣẹ́: ìdàgbàsókè láìsí àpamọ́wọ́ tàbí ẹ̀rọ abẹ́lé. Gbogbo ìgbòkègbodò àti àkọsílẹ̀ jẹ́ àṣedánwò."
   },
   "wallet": {
+    "connectDeclined": "Àpò rẹ kọ ìsopọ̀ náà, nítorí náà a kò pín nǹkan kan. Tẹ So àpò pọ̀ láti tún gbìyànjú.",
     "restoreFootprintConfirm": "A gbọ́dọ̀ mú àwọn dátà àdéhùn tí a fi pamọ́ padà kí ìdúnàádúrà yìí tó lè ṣiṣẹ́. A ó ní kí o fọwọ́ sí ìdúnàádúrà méjì: mímú dátà náà padà (owó nẹ́tíwọ́kì tí a fojú díwọ̀n: {restoreFee} XLM), lẹ́yìn náà parí ìdúnàádúrà rẹ (owó nẹ́tíwọ́kì tí a fojú díwọ̀n: {transactionFee} XLM). Àpapọ̀ owó nẹ́tíwọ́kì tí a fojú díwọ̀n: {totalFee} XLM. Ṣé o fẹ́ tẹ̀síwájú?",
     "restoreFootprintCancelled": "A fagilé ìmúpadàbọ̀sípò. A kò fi ìdúnàádúrà ránṣẹ́.",
     "restoreRequired": "Ìdúnàádúrà yìí nílò kí a mú dátà àdéhùn tí a fi pamọ́ padà. Lo àpò tí a so pọ̀ láti tẹ̀síwájú.",

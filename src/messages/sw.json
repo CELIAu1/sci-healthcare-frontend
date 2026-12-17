@@ -253,6 +253,7 @@
     "escrowIndexerMismatch": "Mnyororo na kiashiria havikubaliani kuhusu dhamana iliyo wazi: mkataba unasema {chain}, kiashiria kinasema {indexed}."
   },
   "wallet": {
+    "connectDeclined": "Pochi yako imekataa muunganisho, kwa hiyo hakuna kilichoshirikiwa. Bonyeza Unganisha pochi ili ujaribu tena.",
     "connect": "Unganisha pochi",
     "checking": "Inatafuta pochi…",
     "noWalletTitle": "Hakuna pochi ya Stellar iliyopatikana",

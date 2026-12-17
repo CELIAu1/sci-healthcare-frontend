@@ -253,6 +253,7 @@
     "escrowIndexerMismatch": "The chain and the indexer disagree about open escrow: the contract says {chain}, the indexer says {indexed}."
   },
   "wallet": {
+    "connectDeclined": "Your wallet declined the connection, so nothing was shared. Press Connect wallet to try again.",
     "restoreFootprintConfirm": "Some archived contract data must be restored before this transaction can run. You will be asked to sign two transactions: restore the data (estimated network fee: {restoreFee} XLM), then complete your transaction (estimated network fee: {transactionFee} XLM). Estimated total network fees: {totalFee} XLM. Continue?",
     "restoreFootprintCancelled": "Restore cancelled. No transaction was submitted.",
     "restoreRequired": "This transaction needs archived contract data restored. Use the connected wallet to continue.",

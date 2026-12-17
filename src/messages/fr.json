@@ -253,6 +253,7 @@
     "escrowIndexerMismatch": "La chaîne et l'indexeur ne sont pas d'accord sur le séquestre ouvert : le contrat indique {chain}, l'indexeur indique {indexed}."
   },
   "wallet": {
+    "connectDeclined": "Votre portefeuille a refusé la connexion : rien n'a été partagé. Appuyez sur Connecter le portefeuille pour réessayer.",
     "connect": "Connecter un portefeuille",
     "checking": "Recherche d'un portefeuille…",
     "noWalletTitle": "Aucun portefeuille Stellar trouvé",
