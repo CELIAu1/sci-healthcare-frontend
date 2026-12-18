@@ -12,12 +12,38 @@ const path = require('node:path');
 const MARKER = '<!-- sci-bundle-report -->';
 const MAX_FILE_BYTES = 1024 * 1024;
 
-/** One side of the comparison, or null when it is missing or unusable. */
+/**
+ * One side of the comparison, or null when it is missing or unusable.
+ *
+ * The file is opened once (refusing symlinks) and checked and read through
+ * that same descriptor, so it cannot be swapped between the check and the
+ * read. At most MAX_FILE_BYTES + 1 bytes are read, whatever the file claims.
+ */
 function readReport(directory, name, parseReport) {
   const file = path.join(directory, name);
-  const stat = fs.lstatSync(file, { throwIfNoEntry: false });
-  if (!stat || !stat.isFile() || stat.size > MAX_FILE_BYTES) return null;
-  return parseReport(fs.readFileSync(file, 'utf8'));
+  let fd;
+  try {
+    fd = fs.openSync(file, fs.constants.O_RDONLY | fs.constants.O_NOFOLLOW);
+  } catch {
+    return null; // Missing, or a symlink.
+  }
+  try {
+    const stat = fs.fstatSync(fd);
+    if (!stat.isFile() || stat.size > MAX_FILE_BYTES) return null;
+    const buffer = Buffer.alloc(MAX_FILE_BYTES + 1);
+    let length = 0;
+    let read;
+    while (
+      length < buffer.length &&
+      (read = fs.readSync(fd, buffer, length, buffer.length - length, null)) > 0
+    ) {
+      length += read;
+    }
+    if (length > MAX_FILE_BYTES) return null; // Grew after the check.
+    return parseReport(buffer.toString('utf8', 0, length));
+  } finally {
+    fs.closeSync(fd);
+  }
 }
 
 /**
